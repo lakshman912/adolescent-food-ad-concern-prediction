@@ -1,0 +1,1031 @@
+Gender,Age,Class,Group,School_type,Education_F,Education_M,Occupation_F,Occupation_M,Relation,Monthly_income,Family_member,Smoking_habit,Chronic_disease,Concern_on_ad,Unhealthy_food_ad,Accurate_info_of_nutri,Celebrity_on_ad,Free_toys_with_food
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Primary,Primary,Others,Housewife,Father,Less than 20000,More than 5,No,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Very concern,Very concern,Not concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,More than 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Father,More than 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,No formal education,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Not concern,Not concern
+Female,14,Nine,Science,Non govt,Primary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Bit Concern
+Male,13,Ten,Science,Govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Primary,Tertiary,Others,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,More than 40000,Less than or equal 5,No,Yes,Not concern,Bit Concern,Bit Concern,Very concern,Very concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,18,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,18,Ten,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Very concern
+Male,16,Ten,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,14,Ten,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Father,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Not concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,No formal education,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,17,Ten,Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,14,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,More than 40000,More than 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,More than 40000,More than 5,No,No,Not concern,Very concern,Very concern,Very concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Science,Govt,Tertiary,Higher secondary,Others,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,17,Ten,Non Science,Govt,Primary,Primary,Private job,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Not concern
+Female,16,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Bit Concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Very concern,Very concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Ten,Non Science,Non govt,Primary,Higher secondary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,13,Nine,Science,Non govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,14,Nine,Science,Non govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,More than 40000,More than 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,More than 40000,More than 5,No,No,Not concern,Very concern,Very concern,Very concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Science,Govt,Tertiary,Higher secondary,Others,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,17,Ten,Non Science,Govt,Primary,Primary,Private job,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Not concern
+Female,16,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Very concern,Very concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Ten,Non Science,Non govt,Primary,Higher secondary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,13,Nine,Science,Non govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,14,Nine,Science,Non govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,No formal education,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,17,Ten,Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,14,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Primary,Primary,Others,Housewife,Father,Less than 20000,More than 5,No,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Very concern,Very concern,Not concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,More than 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Father,More than 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,No formal education,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Not concern,Not concern
+Female,14,Nine,Science,Non govt,Primary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Bit Concern
+Male,13,Ten,Science,Govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Primary,Tertiary,Others,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,More than 40000,Less than or equal 5,No,Yes,Not concern,Bit Concern,Bit Concern,Very concern,Very concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,18,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,18,Ten,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Very concern
+Male,16,Ten,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,14,Ten,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Father,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Primary,Primary,Others,Housewife,Father,Less than 20000,More than 5,No,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Very concern,Very concern,Not concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,More than 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Father,More than 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,No formal education,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Not concern,Not concern
+Female,14,Nine,Science,Non govt,Primary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Bit Concern
+Male,13,Ten,Science,Govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Primary,Tertiary,Others,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,More than 40000,Less than or equal 5,No,Yes,Not concern,Bit Concern,Bit Concern,Very concern,Very concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,18,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,18,Ten,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Very concern
+Male,16,Ten,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,14,Ten,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Father,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Not concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,No formal education,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,17,Ten,Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,14,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,More than 40000,More than 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,More than 40000,More than 5,No,No,Not concern,Very concern,Very concern,Very concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Science,Govt,Tertiary,Higher secondary,Others,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,17,Ten,Non Science,Govt,Primary,Primary,Private job,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Not concern
+Female,16,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Bit Concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Very concern,Very concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Ten,Non Science,Non govt,Primary,Higher secondary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,13,Nine,Science,Non govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,14,Nine,Science,Non govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,More than 40000,More than 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,More than 40000,More than 5,No,No,Not concern,Very concern,Very concern,Very concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Science,Govt,Tertiary,Higher secondary,Others,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,17,Ten,Non Science,Govt,Primary,Primary,Private job,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Not concern
+Female,16,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Very concern,Very concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Ten,Non Science,Non govt,Primary,Higher secondary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,13,Nine,Science,Non govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,14,Nine,Science,Non govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,No formal education,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,17,Ten,Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,14,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Primary,Primary,Others,Housewife,Father,Less than 20000,More than 5,No,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Very concern,Very concern,Not concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,More than 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Father,More than 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,No formal education,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Not concern,Not concern
+Female,14,Nine,Science,Non govt,Primary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Bit Concern
+Male,13,Ten,Science,Govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Primary,Tertiary,Others,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,More than 40000,Less than or equal 5,No,Yes,Not concern,Bit Concern,Bit Concern,Very concern,Very concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,18,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,18,Ten,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Very concern
+Male,16,Ten,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,14,Ten,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Father,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Primary,Primary,Others,Housewife,Father,Less than 20000,More than 5,No,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Very concern,Very concern,Not concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,More than 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Father,More than 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,No formal education,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Not concern,Not concern
+Female,14,Nine,Science,Non govt,Primary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Bit Concern
+Male,13,Ten,Science,Govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Primary,Tertiary,Others,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,More than 40000,Less than or equal 5,No,Yes,Not concern,Bit Concern,Bit Concern,Very concern,Very concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,18,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,18,Ten,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Very concern
+Male,16,Ten,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,14,Ten,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Father,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Not concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,No formal education,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,17,Ten,Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,14,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,More than 40000,More than 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,More than 40000,More than 5,No,No,Not concern,Very concern,Very concern,Very concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Science,Govt,Tertiary,Higher secondary,Others,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,17,Ten,Non Science,Govt,Primary,Primary,Private job,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Not concern
+Female,16,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Bit Concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Very concern,Very concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Ten,Non Science,Non govt,Primary,Higher secondary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,13,Nine,Science,Non govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,14,Nine,Science,Non govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,More than 40000,More than 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,More than 40000,More than 5,No,No,Not concern,Very concern,Very concern,Very concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Science,Govt,Tertiary,Higher secondary,Others,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,17,Ten,Non Science,Govt,Primary,Primary,Private job,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Not concern
+Female,16,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Very concern,Very concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Ten,Non Science,Non govt,Primary,Higher secondary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,13,Nine,Science,Non govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,14,Nine,Science,Non govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,No formal education,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,17,Ten,Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,14,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Primary,Primary,Others,Housewife,Father,Less than 20000,More than 5,No,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Very concern,Very concern,Not concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,More than 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Father,More than 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,No formal education,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Not concern,Not concern
+Female,14,Nine,Science,Non govt,Primary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Bit Concern
+Male,13,Ten,Science,Govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Primary,Tertiary,Others,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,More than 40000,Less than or equal 5,No,Yes,Not concern,Bit Concern,Bit Concern,Very concern,Very concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,18,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,18,Ten,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Very concern
+Male,16,Ten,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,14,Ten,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Father,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Primary,Primary,Others,Housewife,Father,Less than 20000,More than 5,No,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Very concern,Very concern,Not concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,More than 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Father,More than 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,No formal education,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Not concern,Not concern
+Female,14,Nine,Science,Non govt,Primary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Bit Concern
+Male,13,Ten,Science,Govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Primary,Tertiary,Others,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,More than 40000,Less than or equal 5,No,Yes,Not concern,Bit Concern,Bit Concern,Very concern,Very concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,18,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,18,Ten,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Very concern
+Male,16,Ten,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,14,Ten,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Father,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Not concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,No formal education,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,17,Ten,Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,14,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,More than 40000,More than 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,More than 40000,More than 5,No,No,Not concern,Very concern,Very concern,Very concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Science,Govt,Tertiary,Higher secondary,Others,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,17,Ten,Non Science,Govt,Primary,Primary,Private job,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Not concern
+Female,16,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Bit Concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Very concern,Very concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Ten,Non Science,Non govt,Primary,Higher secondary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,13,Nine,Science,Non govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,14,Nine,Science,Non govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,More than 40000,More than 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,More than 40000,More than 5,No,No,Not concern,Very concern,Very concern,Very concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Science,Govt,Tertiary,Higher secondary,Others,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,17,Ten,Non Science,Govt,Primary,Primary,Private job,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Not concern
+Female,16,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Very concern,Very concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Ten,Non Science,Non govt,Primary,Higher secondary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,13,Nine,Science,Non govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,14,Nine,Science,Non govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,No formal education,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,17,Ten,Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,14,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Primary,Primary,Others,Housewife,Father,Less than 20000,More than 5,No,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Very concern,Very concern,Not concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,More than 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Father,More than 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,No formal education,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Not concern,Not concern
+Female,14,Nine,Science,Non govt,Primary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Bit Concern
+Male,13,Ten,Science,Govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Primary,Tertiary,Others,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,More than 40000,Less than or equal 5,No,Yes,Not concern,Bit Concern,Bit Concern,Very concern,Very concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,18,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,18,Ten,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Very concern
+Male,16,Ten,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,14,Ten,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Father,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Primary,Primary,Others,Housewife,Father,Less than 20000,More than 5,No,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Very concern,Very concern,Not concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,More than 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Father,More than 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,No formal education,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Not concern,Not concern
+Female,14,Nine,Science,Non govt,Primary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Bit Concern
+Male,13,Ten,Science,Govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Primary,Tertiary,Others,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,More than 40000,Less than or equal 5,No,Yes,Not concern,Bit Concern,Bit Concern,Very concern,Very concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,18,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,18,Ten,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Very concern
+Male,16,Ten,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,14,Ten,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Father,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Not concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,No formal education,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,17,Ten,Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,14,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,More than 40000,More than 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,More than 40000,More than 5,No,No,Not concern,Very concern,Very concern,Very concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Science,Govt,Tertiary,Higher secondary,Others,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,17,Ten,Non Science,Govt,Primary,Primary,Private job,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Not concern
+Female,16,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Bit Concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Very concern,Very concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Ten,Non Science,Non govt,Primary,Higher secondary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,13,Nine,Science,Non govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,14,Nine,Science,Non govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,More than 40000,More than 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,More than 40000,More than 5,No,No,Not concern,Very concern,Very concern,Very concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Science,Govt,Tertiary,Higher secondary,Others,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Very concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Bit Concern,Bit Concern,Very concern
+Female,15,Nine,Non Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,17,Ten,Non Science,Govt,Primary,Primary,Private job,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Not concern
+Female,16,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Father,More than 40000,More than 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Very concern,Very concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Between 20000 to 40000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Non Science,Non govt,Primary,Primary,Business,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Not concern,Not concern,Bit Concern,Bit Concern,Bit Concern
+Female,17,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Female,15,Ten,Non Science,Non govt,Primary,Higher secondary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,Yes,Not concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,13,Nine,Science,Non govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Female,14,Nine,Science,Non govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,More than 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,15,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,16,Nine,Science,Govt,Primary,No formal education,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Very concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Not concern,Bit Concern,Not concern,Bit Concern
+Female,17,Ten,Science,Non govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Nine,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,17,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,14,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,Yes,Bit Concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,Yes,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,16,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,No formal education,No formal education,Business,Housewife,Care giver,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Primary,Primary,Others,Housewife,Father,Less than 20000,More than 5,No,Yes,Not concern,Bit Concern,Bit Concern,Bit Concern,Not concern
+Male,14,Nine,Science,Non govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Very concern,Very concern,Not concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Less than 20000,More than 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Higher secondary,Higher secondary,Govt Job,Housewife,Father,More than 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,16,Ten,Non Science,Non govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Not concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,No formal education,Primary,Others,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Bit Concern,Very concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Primary,Primary,Others,Housewife,Mother,Less than 20000,More than 5,Yes,No,Bit Concern,Bit Concern,Not concern,Not concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Bit Concern,Bit Concern,Not concern,Not concern
+Female,14,Nine,Science,Non govt,Primary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Bit Concern,Bit Concern,Bit Concern
+Female,16,Ten,Science,Non govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,Yes,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Less than 20000,More than 5,No,No,Not concern,Not concern,Not concern,Not concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Business,Housewife,Mother,Between 20000 to 40000,More than 5,No,No,Bit Concern,Bit Concern,Not concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Private job,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Not concern,Bit Concern,Bit Concern,Not concern,Bit Concern
+Male,13,Ten,Science,Govt,Higher secondary,Higher secondary,Others,Housewife,Father,Less than 20000,Less than or equal 5,Yes,No,Very concern,Very concern,Bit Concern,Bit Concern,Not concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Very concern,Very concern,Very concern
+Male,17,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,15,Nine,Science,Govt,Tertiary,Tertiary,Private job,Service Holder,Mother,Between 20000 to 40000,More than 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,14,Nine,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Nine,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Bit Concern,Very concern,Very concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Primary,Tertiary,Others,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Housewife,Mother,More than 40000,Less than or equal 5,No,Yes,Not concern,Bit Concern,Bit Concern,Very concern,Very concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Service Holder,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Higher secondary,Higher secondary,Govt Job,Service Holder,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,17,Ten,Science,Govt,Tertiary,Tertiary,Govt Job,Service Holder,Mother,Between 20000 to 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,18,Ten,Science,Govt,Higher secondary,Primary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Very concern
+Male,18,Ten,Science,Govt,Tertiary,Higher secondary,Private job,Housewife,Mother,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Not concern,Very concern
+Male,16,Ten,Science,Govt,Tertiary,Tertiary,Others,Housewife,Father,More than 40000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Not concern,Bit Concern
+Male,14,Ten,Science,Govt,Tertiary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Very concern,Very concern,Bit Concern,Very concern,Bit Concern
+Male,16,Ten,Science,Govt,Primary,Primary,Private job,Housewife,Father,Less than 20000,Less than or equal 5,No,Yes,Bit Concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,16,Ten,Science,Govt,Tertiary,Higher secondary,Govt Job,Housewife,Father,Between 20000 to 40000,Less than or equal 5,No,Yes,Very concern,Very concern,Bit Concern,Bit Concern,Bit Concern
+Male,15,Ten,Science,Govt,Higher secondary,Higher secondary,Business,Housewife,Mother,Less than 20000,Less than or equal 5,No,No,Bit Concern,Very concern,Bit Concern,Not concern,Bit Concern

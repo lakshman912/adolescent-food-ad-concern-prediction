@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+<style>
+    .home-container {
+        text-align: center;
+        margin-top: 60px;
+        padding: 20px;
+    }
+
+    .abstract-box {
+        max-width: 800px;
+        margin: 30px auto;
+        padding: 25px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        text-align: justify;
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .title {
+        font-size: 28px;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+</style>
+
+<div class="home-container">
+
+    <div class="title">
+        Predicting Adolescent Concern Over Unhealthy Food Ads Using Explainable AI
+    </div>
+
+    <div class="abstract-box">
+        This application focuses on analyzing and predicting the level of concern among adolescents 
+        regarding unhealthy food advertisements. Using advanced machine learning techniques, the system 
+        evaluates multiple factors such as demographic details, family background, lifestyle habits, 
+        and exposure to advertisements. 
+        
+        The model incorporates explainable AI methods to provide transparent and interpretable predictions, 
+        helping researchers, educators, and policymakers better understand behavioral patterns. 
+        
+        By identifying key influencing factors, this system aims to promote healthier decision-making 
+        and awareness among young individuals regarding food choices and advertising impact.
+    </div>
+
+    {% if session.get('user') %}
+        <a href="/prediction" class="btn btn-success btn-lg mt-3">
+            🔍 Start Prediction
+        </a>
+    {% endif %}
+
+</div>
+
+{% endblock %}
